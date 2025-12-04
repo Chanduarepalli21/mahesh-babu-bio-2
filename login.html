@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            background: url("./Screenshot\ 2025-12-04\ 103724.png") center/cover no-repeat;
+            font-family: sans-serif;
+            color: white;
+        }
+        @media(max-width: 768px) {
+            body {
+                background-attachment: scroll;
+                height: 100vh;
+            }
+        }
+
+        .parent {
+            margin: auto;
+            margin-top: 10%;
+            border-radius: 10px;
+            backdrop-filter: blur(20px);
+            width: 25%;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 20px 30px;
+        }
+        @media(max-width: 768px) {
+            .parent {
+                width: 80%;
+                margin-top: 20%;
+            }
+        }
+
+        .parent a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            font-size: 75%;
+        }
+
+        .form-group input {
+            background-color: rgba(255, 255, 255, 0.1);
+            border: 1px solid white;
+            padding: 15px 10px;
+            width: 90%;
+            border-radius: 25px;
+            color: white;
+        }
+
+        .form-group input::placeholder {
+            color: rgb(240, 240, 240);
+        }
+
+        .form-checkbox {
+            text-align: left;
+            font-size: 75%;
+            width: 90%;
+            margin: auto;
+        }
+
+        .form-checkbox a {
+            float: right;
+        }
+
+        .form-group button {
+            width: 100%;
+            padding: 15px 10px;
+            border: none;
+            margin-top: 20px;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        .form-group button:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            color: white;
+            border: 1px solid white;
+        }
+    </style>
+</head>
+
+<body>
+    <form class="parent" action="./biograph.html">
+        <h1>Login</h1>
+
+        <div class="form-group">
+            <input type="email" placeholder="Email ID">
+        </div>
+
+        <div class="form-group">
+            <input type="password" placeholder="Password">
+        </div>
+
+        <div class="form-checkbox">
+            <input type="checkbox"> Remember me
+            <a href="">Forget Password</a>
+        </div>
+
+        <div class="form-group">
+            <button>Login</button>
+        </div>
+
+        <div class="form-group">
+            Don't have an account? <a href="">Register</a>
+        </div>
+    </form>
+</body>
+
+</html>

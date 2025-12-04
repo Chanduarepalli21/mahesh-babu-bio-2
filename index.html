@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            background: url("./Screenshot\ 2025-12-04\ 103724.png") center/cover no-repeat;
+            font-family: sans-serif;
+            color: white;
+        }
+        @media(max-width: 768px) {
+            body {
+                background-attachment: scroll;
+                height: 100vh;
+            }
+        }
+
+        .parent{
+            width: 28%;
+            margin: auto;
+            margin-top: 5%;
+            padding: 25px 30px;
+            border-radius: 10px;
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255,255,255,0.3);
+            text-align: center;
+        }
+        @media(max-width: 768px) {
+            .parent {
+                width: 85%;
+                margin-top: 15%;
+            }
+        }
+
+        .title{
+            margin-bottom: 20px;
+        }
+
+        .form-group{
+            margin-bottom: 18px;
+            font-size: 80%;
+            text-align: left;
+        }
+
+        .input-box{
+            width: 95%;
+            padding: 12px 10px;
+            border: 1px solid white;
+            border-radius: 25px;
+            background-color: rgba(255,255,255,0.1);
+            color: white;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+
+        select.input-box{
+            color: black;
+            background-color: white;
+        }
+
+        .input-box::placeholder{
+            color: rgb(240,240,240);
+        }
+
+        .checkbox-row{
+            display: flex;
+            justify-content: space-between;
+            width: 95%;
+            margin-top: 10px;
+            font-size: 90%;
+        }
+
+        .checkbox-item{
+            width: 25%;
+        }
+
+        .btn{
+            width: 100%;
+            padding: 15px 10px;
+            border: none;
+            margin-top: 10px;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        .btn:hover{
+            background-color: rgba(255,255,255,0.1);
+            color: white;
+            border: 1px solid white;
+        }
+    </style>
+
+</head>
+<body>
+
+    <form action="./login.html" class="parent">
+
+        <h1 class="title">Registration Form</h1>
+
+        <div class="form-group">
+            <input type="text" class="input-box" placeholder="Enter Name" required>
+        </div>
+
+        <div class="form-group">
+            <input type="email" class="input-box" placeholder="Enter Email">
+        </div>
+
+        <div class="form-group">
+            <input type="password" class="input-box" placeholder="Enter Password">
+        </div>
+
+        <div class="form-group">
+            <input type="password" class="input-box" placeholder="Confirm Password">
+        </div>
+
+        <div class="form-group">
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+        </div>
+
+        <div class="form-group checkbox-row">
+            <div class="checkbox-item"><input type="checkbox"> 10th</div>
+            <div class="checkbox-item"><input type="checkbox"> Inter</div>
+            <div class="checkbox-item"><input type="checkbox"> Diploma</div>
+            <div class="checkbox-item"><input type="checkbox"> B.Tech</div>
+        </div>
+
+        <div class="form-group">
+            Profile Picture:<br>
+            <input type="file" style="margin-top:10px;">
+        </div>
+
+        <div class="form-group">
+            <select class="input-box">
+                <option>Select your city</option>
+                <option>Vijayawada</option>
+                <option>Chennai</option>
+                <option>Hyderabad</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <input type="date" class="input-box">
+        </div>
+
+        <button class="btn">Register</button>
+
+    </form>
+
+</body>
+</html>
